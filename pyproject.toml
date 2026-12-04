@@ -3,10 +3,17 @@ name = "test"
 version = "0.1.0"
 description = ""
 authors = [
-    {name = "@david_veretennikov",email = "svetik_velikiii@mail.ru"}
+    {name = "",email = "svetik_velikiii@mail.ru"}
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "asgiref (==3.13.0)",
+    "django (==5.2.19)",
+    "django-filter (==26.2)",
+    "djangorestframework (==3.18.3)",
+    "pillow (==13.0.0)",
+    "sqlparse (==0.4.2)",
+    "tzdata (==2026.6)"
 ]
 
 
