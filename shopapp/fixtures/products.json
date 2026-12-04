@@ -1,0 +1,41 @@
+[
+{
+  "model": "shopapp.product",
+  "pk": 1,
+  "fields": {
+    "name": "aa",
+    "description": "a",
+    "price": "0.00",
+    "discount": 0,
+    "created_at": "2026-11-12T01:47:21.279Z",
+    "archived": false,
+    "created_by": null
+  }
+},
+{
+  "model": "shopapp.product",
+  "pk": 2,
+  "fields": {
+    "name": "a",
+    "description": "aa",
+    "price": "0.00",
+    "discount": 0,
+    "created_at": "2026-11-12T01:49:38.485Z",
+    "archived": false,
+    "created_by": null
+  }
+},
+{
+  "model": "shopapp.product",
+  "pk": 3,
+  "fields": {
+    "name": "√тЇ",
+    "description": "ЇЇЇ",
+    "price": "0.00",
+    "discount": 0,
+    "created_at": "2026-11-12T01:56:23.154Z",
+    "archived": false,
+    "created_by": null
+  }
+}
+]

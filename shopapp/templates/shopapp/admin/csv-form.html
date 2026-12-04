@@ -1,0 +1,13 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+  <div>
+    <h1>Импорт заказов из CSV</h1>
+    <form method="post" enctype="multipart/form-data">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit" class="button default">Импортировать</button>
+      <a href=".." class="button cancel-link">Назад к списку</a>
+    </form>
+  </div>
+{% endblock %}

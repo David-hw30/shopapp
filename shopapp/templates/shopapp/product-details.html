@@ -1,0 +1,33 @@
+{% extends 'shopapp/base.html' %}
+
+{% block title %}
+    Product details
+{% endblock %}
+
+{% block body %}
+    <h1>Product details:</h1>
+    <div>
+        <p>Name: {{ product.name }}</p>
+        <p>Description: {{ product.description }}</p>
+        <p>Price: {{ product.price }}</p>
+        <p>Discount: {% firstof product.discount 'no discount' %}</p>
+    </div>
+
+    <div>
+        <a href="{% url 'shopapp:products_list' %}">
+            Back to products
+        </a>
+    </div>
+
+    <div>
+        <a href="{% url 'shopapp:product_update' product.pk %}">
+            Update product
+        </a>
+    </div>
+
+    <div>
+        <a href="{% url 'shopapp:product_archive' product.pk %}">
+            Archive product
+        </a>
+    </div>
+{% endblock %}

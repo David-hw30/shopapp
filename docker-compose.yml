@@ -1,0 +1,16 @@
+services:
+  web:
+    build: .
+    container_name: shop_web
+    restart: always
+    env_file:
+      - .env
+    environment:
+      - DJANGO_DEBUG=1
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./media:/app/media
+    command: >
+      sh -c "python manage.py migrate &&
+             python manage.py runserver 0.0.0.0:8000"

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Изменение профиля</title>
+</head>
+<body>
+
+    <h1>Изменение профиля</h1>
+
+    {% if profile.avatar %}
+        <p>Текущая аватарка:</p>
+        <img src="{{ profile.avatar.url }}"
+             alt="Текущая аватарка"
+             width="200">
+    {% else %}
+        <p>Аватар отсутствует</p>
+    {% endif %}
+
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">
+            Сохранить изменения
+        </button>
+    </form>
+
+    <a href="{% url 'profile_detail' profile.user.pk %}">
+        Назад к профилю
+    </a>
+
+</body>
+</html>

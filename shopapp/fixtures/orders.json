@@ -1,0 +1,81 @@
+[
+{
+  "model": "shopapp.order",
+  "pk": 1,
+  "fields": {
+    "delivery_address": "asd",
+    "promocode": "asd",
+    "created_at": "2026-11-12T13:31:44.965Z",
+    "user": 1,
+    "products": [
+      2
+    ]
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 2,
+  "fields": {
+    "delivery_address": "sad",
+    "promocode": "sad",
+    "created_at": "2026-11-12T13:32:31.378Z",
+    "user": 1,
+    "products": [
+      2,
+      3
+    ]
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 3,
+  "fields": {
+    "delivery_address": "√тЇт",
+    "promocode": "Ї√т",
+    "created_at": "2026-11-12T13:45:28.894Z",
+    "user": 1,
+    "products": [
+      3
+    ]
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 4,
+  "fields": {
+    "delivery_address": "√тЇт",
+    "promocode": "Ї√тЇ√",
+    "created_at": "2026-11-12T13:47:06.838Z",
+    "user": 1,
+    "products": [
+      3
+    ]
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 5,
+  "fields": {
+    "delivery_address": "sadd",
+    "promocode": "asdas",
+    "created_at": "2026-11-12T14:15:32.404Z",
+    "user": 1,
+    "products": [
+      2
+    ]
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 6,
+  "fields": {
+    "delivery_address": "Iara",
+    "promocode": "SOSAITI",
+    "created_at": "2026-11-12T14:15:43.966Z",
+    "user": 1,
+    "products": [
+      2
+    ]
+  }
+}
+]

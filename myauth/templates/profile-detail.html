@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Профиль пользователя</title>
+</head>
+<body>
+
+    <h1>Профиль пользователя</h1>
+
+    <p>Имя: {{ profile.user.username }}</p>
+    <p>Email: {{ profile.user.email }}</p>
+    <p>Имя: {{ profile.user.first_name }}</p>
+    <p>Фамилия: {{ profile.user.last_name }}</p>
+
+    {% if profile.avatar %}
+        <img src="{{ profile.avatar.url }}"
+             alt="Аватар"
+             width="200">
+    {% else %}
+        <p>Аватар отсутствует</p>
+    {% endif %}
+
+    {% if request.user.is_staff or request.user == profile.user %}
+        <p>
+            <a href="{% url 'profile_update' profile.user.pk %}">
+                Изменить профиль
+            </a>
+        </p>
+    {% endif %}
+
+    <a href="{% url 'user_list' %}">
+        Назад к списку пользователей
+    </a>
+
+</body>
+</html>

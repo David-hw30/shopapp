@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Пользователи</title>
+</head>
+<body>
+
+    <h1>Все пользователи</h1>
+
+    {% for user in users %}
+        <div>
+            <a href="{% url 'profile_detail' user.pk %}">
+                {{ user.username }}
+            </a>
+        </div>
+    {% empty %}
+        <p>Пользователей ещё нет</p>
+    {% endfor %}
+
+    <a href="{% url 'about_me' %}">
+        Мой профиль
+    </a>
+
+</body>
+</html>
